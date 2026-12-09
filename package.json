@@ -1,0 +1,17 @@
+{
+  "name": "ipl-auction-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-quality IPL Auction Simulator with Mega, Mini, and Custom auctions, official retention/RTM rules, PostgreSQL + Supabase, and real-time multiplayer.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "migrate": "npm --prefix server run migrate",
+    "seed": "npm --prefix server run seed",
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
